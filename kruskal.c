@@ -33,7 +33,7 @@ int main()
     for (int i = 0; i < n; i++)
         parent[i] = i;
 
-    printf("Spanning Tree Exists\n");
+   
     printf("Edges in Minimum Spanning Tree:\n");
 
     while (edgeCount < n - 1)
@@ -66,8 +66,10 @@ int main()
         e[pos].cost = 9999;
     }
 
-    if (edgeCount == n - 1)
+    if (edgeCount == n - 1){
+         printf("Spanning Tree Exists\n");
         printf("Cost of Minimum Spanning Tree = %d\n", total);
+       }
     else
         printf("Spanning Tree Does Not Exist\n");
 
